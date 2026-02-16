@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Create Account</title>
+
+<style>
+body{
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #fff9c4, #ffe4ec);
+    margin:0;
+}
+
+
+.container{
+    width:650px;
+    margin:50px auto;
+    background:#fffdf7;
+    padding:28px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+    border:2px solid #fff3a6;
+}
+
+
+h2{
+    text-align:center;
+    color:#e48ab0;
+    margin-bottom:20px;
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+/* Rows */
+.row{
+    display:flex;
+    gap:12px;
+    margin-bottom:14px;
+}
+
+
+input, select, textarea{
+    width:100%;
+    padding:11px;
+    border:2px solid #8ca2b3;
+    border-radius:12px;
+    font-size:14px;
+    background:#fffef9;
+    outline:none;
+    transition:0.25s;
+}
+
+
+input:focus, select:focus, textarea:focus{
+    border-color:#ffb6c1;
+    box-shadow:0 0 8px rgba(255,182,193,0.5);
+}
+
+
+textarea{
+    resize:none;
+    height:75px;
+}
+
+
+button{
+    width:100%;
+    padding:13px;
+    background: linear-gradient(135deg, #ffe680, #ffb6c1);
+    color:#7a4a5d;
+    border:none;
+    border-radius:14px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:6px;
+    transition:0.25s;
+}
+
+
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(0,0,0,0.15);
+}
+
+
+.container::before{
+    content:"";
+    display:block;
+    width:80px;
+    height:5px;
+    background:#ffe680;
+    margin:0 auto 18px auto;
+    border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2> Create Your Account </h2>
+
+<form action="save.php" method="POST">
+
+<div class="row">
+<input type="text" name="first_name" placeholder="First Name" required>
+<input type="text" name="last_name" placeholder="Last Name" required>
+</div>
+
+<div class="row">
+<input type="text" name="username" placeholder="Username" required>
+<input type="text" name="phone" placeholder="Phone Number">
+</div>
+
+<input type="email" name="email" placeholder="Email Address" required><br><br>
+
+<div class="row">
+<select name="gender" required>
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<input type="date" name="birth_date" required>
+</div>
+
+<div class="row">
+<input type="text" name="country" placeholder="Country">
+<input type="text" name="company" placeholder="Company Name">
+</div>
+
+<div class="row">
+<textarea name="home_address" placeholder="Home Address"></textarea>
+<textarea name="office_address" placeholder="Office Address"></textarea>
+</div>
+
+<div class="row">
+<input type="password" name="password" placeholder="Password" required>
+<input type="password" name="confirm_password" placeholder="Confirm Password" required>
+</div>
+
+<button type="submit">Register </button>
+
+</form>
+</div>
+
+</body>
+</html>
